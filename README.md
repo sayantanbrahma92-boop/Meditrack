@@ -2,6 +2,10 @@
 
 MediTrack is a console-based Java application for managing doctors, patients, appointments, and billing.
 
+##Assignment Details
+Name - Sayantan Brahma
+Email - sayantan.brahma92@gmail.com
+
 ## Features
 - Add and manage doctors and patients
 - Create and view appointments
